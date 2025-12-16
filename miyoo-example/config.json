@@ -1,0 +1,6 @@
+{
+"label":"Example",
+"icon":"/mnt/SDCARD/Icons/Default/app/terminal.png",
+"launch":"launch.sh",
+"description":"Game example"
+}
